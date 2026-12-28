@@ -1,0 +1,14 @@
+# 私人影片同輸出，唔好入 repo
+*.mp4
+*.mov
+*.MOV
+*.m4v
+*.csv
+strips/
+
+# 模型同環境
+*.pt
+v/
+.venv/
+__pycache__/
+runs/
