@@ -43,4 +43,4 @@
 ## 之後先做(要使用者同意先開始)
 
 - 取消兩人上限:支援任意人數,每人有名同慣用手,交叉或換邊都要認得返。
-- 授權:repo 保持 private,暫時唔加 LICENSE。ultralytics 係 AGPL-3.0,公開前要先決定:用 AGPL-3.0,或者換走 ultralytics(先試 RTMPose,要核實代碼同權重授權)再用 MIT。
+- 授權:repo 已經公開,LICENSE 係 MIT。ultralytics 係 AGPL-3.0,呢點仲未解決,要決定:改用 AGPL-3.0,或者換走 ultralytics(先試 RTMPose,要核實代碼同權重授權)並保留 MIT。
