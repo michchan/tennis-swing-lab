@@ -1,4 +1,4 @@
-# 私人影片同輸出，唔好入 repo
+# Private videos and generated output: never commit these
 *.mp4
 *.mov
 *.MOV
@@ -6,7 +6,7 @@
 *.csv
 strips/
 
-# 模型同環境
+# Model weights and local environment
 *.pt
 v/
 .venv/
