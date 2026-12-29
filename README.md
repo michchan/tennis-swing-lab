@@ -55,3 +55,9 @@ python 4_strips.py test.mp4 pose.csv 8
 - Only the largest person on each side is kept. Crop out doubles partners and people on nearby courts first.
 - If players change ends, split the video first.
 - It can't tell forehands, backhands and serves apart.
+
+## Licence
+
+Copyright (C) 2026 Michael Chan L. S.
+
+Licensed under the GNU Affero General Public License v3.0 (AGPL-3.0). See [LICENSE](LICENSE). This matches [ultralytics](https://github.com/ultralytics/ultralytics), which does the pose detection.

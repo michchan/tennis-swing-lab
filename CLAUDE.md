@@ -27,4 +27,4 @@ This file is for lasting rules and decisions only. Keep plans, progress and rese
 
 ## Licence
 
-The repo is public under MIT, but ultralytics is AGPL-3.0. This conflict is unresolved, so don't change LICENSE or replace ultralytics without asking.
+The repo is public under AGPL-3.0, to match ultralytics, which it depends on. Check that any new dependency or copied code is compatible with AGPL-3.0.
