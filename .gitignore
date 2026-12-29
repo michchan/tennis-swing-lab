@@ -1,0 +1,14 @@
+# Private videos and generated output: never commit these
+*.mp4
+*.mov
+*.MOV
+*.m4v
+*.csv
+strips/
+
+# Model weights and local environment
+*.pt
+v/
+.venv/
+__pycache__/
+runs/
